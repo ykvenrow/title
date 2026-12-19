@@ -1,0 +1,29 @@
+{
+  "nasaGistemp": {
+    "id": "NASA-GISTEMP-V4-2026-11",
+    "title": "NASA GISTEMP v4 global annual land–ocean temperature anomaly",
+    "version": "v4 2026-11",
+    "source": "https://data.giss.nasa.gov/gistemp/",
+    "dataFile": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+    "derivedSnapshot": "https://environmentdashboard.org/data/temp/gistemp-v4/annual-1880-1899",
+    "accessed": "2026-12-13",
+    "coverage": "1880–2025 complete annual values",
+    "unit": "°C relative to 1880–1899 mean; exact 0.001°C derived series",
+    "transformation": "The public derived table displays values to 0.01°C. The source NASA J-D annual values are in 0.01°C increments. The exact 1880–1899 mean is -0.227°C. The bundled 0.001°C series reconstructs the source hundredth by reversing the displayed rounding (round(displayed value - 0.227 to 0.01), then adds 0.227). This preserves the original NASA annual hundredths and the full source precision; it is not a 2-decimal rounded chart series. Additive rebasing does not change fitted slopes. The opening six-year lesson uses the original 1951–1980 anomalies from the ATLAS brief.",
+    "basis": "Combined land-surface air temperature over land and sea-surface water temperature over ocean; based on NOAA GHCN v4 and ERSST v5.",
+    "citation": "GISTEMP Team, 2026: GISS Surface Temperature Analysis (GISTEMP), version 4. NASA Goddard Institute for Space Studies. Lenssen et al. (2024), JGR Atmospheres, 129(17), e2023JD040179."
+  },
+  "noaaCo2": {
+    "id": "NOAA-GML-GLOBAL-CO2-2026-11",
+    "title": "NOAA globally averaged marine-surface annual mean CO₂",
+    "version": "2026-11",
+    "source": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+    "dataFile": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+    "derivedSnapshot": "https://environmentdashboard.org/data/co2/noaa-gml/annual-global",
+    "accessed": "2026-11-21",
+    "coverage": "1979–2025; 2025 preliminary",
+    "unit": "ppm dry-air mole fraction",
+    "basis": "Annual mean CO₂ averaged over NOAA's global network of marine surface sites; last year is preliminary.",
+    "citation": "Lan, X., Tans, P. and K.W. Thoning: Trends in globally-averaged CO₂ determined from NOAA Global Monitoring Laboratory measurements. Version 2026-11. DOI: 10.15138/9N0H-ZH07."
+  }
+}
